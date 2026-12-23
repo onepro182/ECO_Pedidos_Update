@@ -1,8 +1,8 @@
 {
-  "version": "1.3.9",
-  "versionCode": 14,
-  "url": "https://github.com/onepro182/ECO_Pedidos_Update/releases/download/v1.3.9/ECO-Pedidos-1.3.9.apk",
-  "sha256": "6c97ae11e9a5358421fdcf4de5dbc1685c407edb48fc79a07c64e06908306792",
-  "size": 87041,
-  "notas": "Declarada para Android 14: se acaba el aviso de version antigua. Permiso de avisos y tarjeta en Ajustes para encenderlos."
+  "version": "1.3.10",
+  "versionCode": 15,
+  "url": "https://github.com/onepro182/ECO_Pedidos_Update/releases/download/v1.3.10/ECO-Pedidos-1.3.10.apk",
+  "sha256": "8c9e3f7672be0c9eac6be16247dff3797b0d27216481ce11f2cad70524e306ba",
+  "size": 91137,
+  "notas": "Login: se ve lo que contesta la tienda (codigo y texto) y boton para ver la contrasena. Sin recorte de espacios."
 }
