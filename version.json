@@ -1,8 +1,8 @@
 {
-  "version": "1.3.7",
-  "versionCode": 12,
-  "url": "https://github.com/onepro182/ECO_Pedidos_Update/releases/download/v1.3.7/ECO-Pedidos-1.3.7.apk",
-  "sha256": "c698f57c4f0228338d21f12937353b5cd45e6c9909c5a19ef7a0e461070cf4a4",
+  "version": "1.3.8",
+  "versionCode": 13,
+  "url": "https://github.com/onepro182/ECO_Pedidos_Update/releases/download/v1.3.8/ECO-Pedidos-1.3.8.apk",
+  "sha256": "56aa506f08d57dfc1e9d3243472c63a09d156b4c805da5bf1924d5fe1b6f19b1",
   "size": 87341,
-  "notas": "Sesion caducada: el tablero avisa en claro y no se queda cargando para siempre."
+  "notas": "Pantalla de entrada que cabe en moviles pequenos; avisos en claro cuando la tienda no contesta."
 }
