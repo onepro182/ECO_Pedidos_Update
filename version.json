@@ -1,9 +1,9 @@
 {
-  "version": "1.0.0",
+  "version": "1.1.0",
   "date": "2026-12-23",
-  "file": "ECO-Pedidos-1.0.0.apk",
-  "size": 54047,
-  "sha256": "63c4338330ec54f34fbf75b58fa0a355bbfcaa463064bc78b84f3656c249bdad",
-  "url": "https://github.com/onepro182/ECO_Pedidos_Update/releases/download/v1.0.0/ECO-Pedidos-1.0.0.apk",
-  "notes": "Avisos de pedido nuevo con sonido y vibracion, sin depender del navegador."
+  "file": "ECO-Pedidos-1.1.0.apk",
+  "size": 66335,
+  "sha256": "3bb4001faae79696081cae41c3e824149675b6869a2d8915d307038882f5d9e5",
+  "url": "https://github.com/onepro182/ECO_Pedidos_Update/releases/download/v1.1.0/ECO-Pedidos-1.1.0.apk",
+  "notes": "Chat con clientes dentro de la app y avisos de mensaje nuevo, con sonido y vibracion."
 }
