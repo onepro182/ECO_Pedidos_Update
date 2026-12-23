@@ -1,5 +1,8 @@
 {
-  "version": "1.3.5",
-  "url": "https://github.com/onepro182/ECO_Pedidos_Update/releases/download/v1.3.5/ECO-Pedidos-1.3.5.apk",
-  "notas": "Boton Buscar actualizacion y comprobacion cada 12 horas."
+  "version": "1.3.6",
+  "versionCode": 11,
+  "url": "https://github.com/onepro182/ECO_Pedidos_Update/releases/download/v1.3.6/ECO-Pedidos-1.3.6.apk",
+  "sha256": "f21398d5477344eb065068691803049f954d8f5852afcb1897a0cced16a52381",
+  "size": 87017,
+  "notas": "Tablero con lo del dia, ultimos 7 dias, top 5 del mes, lista de productos sin stock (0 en rojo y AGOTADO) y avisos. Barra inferior Pedidos/Chat/Ajustes."
 }
